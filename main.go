@@ -56,7 +56,7 @@ func run() error {
 
 func main() {
 	if err := run(); err != nil {
-		fmt.Fprintln(os.Stderr, "material-icons:", err)
+		fmt.Fprintln(os.Stderr, "[ERROR]", err)
 		os.Exit(1)
 	}
 }
